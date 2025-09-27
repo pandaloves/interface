@@ -28,6 +28,7 @@ public class FileNameStorage implements NameStorage {
         }
     }
 
+    @Override
     public void listNames() {
         try (BufferedReader reader = new BufferedReader(new FileReader(file))) {
             String line;
@@ -39,6 +40,7 @@ public class FileNameStorage implements NameStorage {
         }
     }
 
+    @Override
     public String getName(String name) {
         try (BufferedReader reader = new BufferedReader(new FileReader(file))) {
             String line;

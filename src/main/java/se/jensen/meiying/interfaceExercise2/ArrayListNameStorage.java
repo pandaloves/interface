@@ -15,6 +15,7 @@ public class ArrayListNameStorage implements NameStorage {
         names.add(name);
     }
 
+    @Override
     public void listNames() {
         if (names.isEmpty()) {
             System.out.println("There is no name.");
@@ -25,6 +26,7 @@ public class ArrayListNameStorage implements NameStorage {
         }
     }
 
+    @Override
     public String getName(String name) {
         for (String n : names) {
             if (n.equals(name)) {

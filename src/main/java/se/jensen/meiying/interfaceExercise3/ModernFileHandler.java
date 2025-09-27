@@ -24,6 +24,7 @@ public class ModernFileHandler implements FileHandler {
         }
     }
 
+    @Override
     public String readFromFile(String fileName) {
         try {
             Path path = Path.of(fileName);
