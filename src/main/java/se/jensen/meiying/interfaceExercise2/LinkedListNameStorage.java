@@ -15,6 +15,7 @@ public class LinkedListNameStorage implements NameStorage {
         names.add(name);
     }
 
+    @Override
     public void listNames() {
         if (names.isEmpty()) {
             System.out.println("There is no name.");
@@ -25,6 +26,7 @@ public class LinkedListNameStorage implements NameStorage {
         }
     }
 
+    @Override
     public String getName(String name) {
         for (int i = 0; i < names.size(); i++) {
             if (names.get(i).equals(name)) {

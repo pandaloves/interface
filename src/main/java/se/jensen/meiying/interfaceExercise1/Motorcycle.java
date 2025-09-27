@@ -6,6 +6,7 @@ public class Motorcycle implements Movable, Soundable {
         System.out.println("Motorcykeln rör sig framåt.");
     }
 
+    @Override
     public void makeSound() {
         System.out.println("Motorcykeln gör ljud: Vroom!");
     }

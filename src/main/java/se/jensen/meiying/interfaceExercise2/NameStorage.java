@@ -1,9 +1,9 @@
 package se.jensen.meiying.interfaceExercise2;
 
 public interface NameStorage {
-    public void addName(String name);
+    void addName(String name);
 
-    public void listNames();
+    void listNames();
 
-    public String getName(String name);
+    String getName(String name);
 }
