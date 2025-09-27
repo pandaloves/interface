@@ -17,7 +17,7 @@ public class LinkedListNameStorage implements NameStorage {
 
     public void listNames() {
         if (names.isEmpty()) {
-            System.out.println("Det inte finns några namn.");
+            System.out.println("There is no name.");
         } else {
             for (int i = 0; i < names.size(); i++) {
                 System.out.println("No." + i + 1 + " name: " + names.get(i));

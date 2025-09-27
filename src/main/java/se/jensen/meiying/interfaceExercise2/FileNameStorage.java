@@ -50,6 +50,6 @@ public class FileNameStorage implements NameStorage {
         } catch (IOException e) {
             e.printStackTrace();
         }
-        return "Namnet finns inte i listan.";
+        return "The name is not in the list.";
     }
 }

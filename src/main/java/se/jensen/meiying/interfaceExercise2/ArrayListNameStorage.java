@@ -17,7 +17,7 @@ public class ArrayListNameStorage implements NameStorage {
 
     public void listNames() {
         if (names.isEmpty()) {
-            System.out.println("Det inte finns några namn.");
+            System.out.println("There is no name.");
         } else {
             for (String n : names) {
                 System.out.println(n);

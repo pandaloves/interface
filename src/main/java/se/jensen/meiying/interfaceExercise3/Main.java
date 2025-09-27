@@ -5,7 +5,7 @@ public class Main {
         FileHandler handler = new ModernFileHandler();
 
         handler.writeToFile("example.txt", "Hello world!");
-        handler.writeToFile("example.txt", "This is a java test!");
+        handler.writeToFile("example.txt", "This is a test with FileHandler.");
 
         System.out.println("Content in the file:");
         System.out.println(handler.readFromFile("example.txt"));
