@@ -1,6 +1,6 @@
 package se.jensen.meiying.interfaceExercise1;
 
-// Övningar: Använda interfaces i Java
+// I nterfaces övningar
 
 public class Main {
     public static void main(String[] args) {
